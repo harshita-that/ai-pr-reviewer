@@ -11,18 +11,19 @@
   "dependencies": {
     "next": "^14.0.0",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "axios": "^1.6.0",
+    "octokit": "^3.1.0"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.1",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.2.2",
     "@types/node": "^20.5.0",
     "@types/react": "^18.2.20",
     "@types/react-dom": "^18.2.7",
-    "autoprefixer": "^10.4.27",
     "eslint": "^8.48.0",
-    "eslint-config-next": "^14.0.0",
-    "postcss": "^8.5.8",
-    "tailwindcss": "^3.4.19",
-    "typescript": "^5.2.2"
+    "eslint-config-next": "^14.0.0"
   }
 }
